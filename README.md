@@ -235,7 +235,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 - Email: llight614@gmail.com
 - Phone: +852 9809 7784
-- GitHub: [@yourusername](https://github.com/lightlau614)
+- GitHub: [@lightlau614](https://github.com/lightlau614)
 - LinkedIn: [Your LinkedIn](https://www.linkedin.com/in/mark-lau-0509b6165/)
 
 ## 🙏 Acknowledgments
